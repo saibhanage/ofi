@@ -1,0 +1,26 @@
+{
+  "numeric_features": [
+    "Delivery_Cost",
+    "Order_Value_INR"
+  ],
+  "categorical_features": [
+    "Carrier_Assignment",
+    "Destination",
+    "Origin",
+    "Product_Category",
+    "Special_Handling",
+    "Weather_Impact"
+  ],
+  "feature_order": [
+    "Carrier_Assignment",
+    "Delivery_Cost",
+    "Destination",
+    "Order_Value_INR",
+    "Origin",
+    "Product_Category",
+    "Special_Handling",
+    "Weather_Impact"
+  ],
+  "target": "is_delayed",
+  "accuracy": 0.575
+}
